@@ -11,7 +11,7 @@ NetTally requires .NET 4.5.2. This is available on any version of Windows of Vis
 
 There is no installer.  Just unzip the files into their own directory, and run the .exe
 
-The latest version of the program can be downloaded from [Google Drive](https://drive.google.com/folderview?id=0B0A0wGYYRRdaUDhYekJUZGY2dVE&usp=sharing).  In addition, there's a subdirectory within that folder, called 'NetTally', that contains the unzipped program.  If you link the Google Drive folder to your own (running the desktop version of Google Drive), it should always automatically update to the latest version placed there, so you don't have to check for newer .zip files yourself.
+The latest version of the program can be downloaded from [Google Drive](https://drive.google.com/folderview?id=0B0A0wGYYRRdaUDhYekJUZGY2dVE&usp=sharing).  In addition, there's a subdirectory within that folder, called 'NetTally', that contains the unzipped program.  If you link the Google Drive folder to your own (running the desktop version of Google Drive), it should automatically update to the latest version placed there, so you don't have to check for newer .zip files yourself.
 
 **Limitations**
 
