@@ -66,3 +66,7 @@ In the above, the thread lines of Setup/Transport/Fight are the actual plan, and
 Any number of Base Plans may be created within a single post, however only up to the point where a non-Base Plan vote line is encountered (ie: a top-level vote line that does not start with `Base Plan`).  Anything beyond that is considered part of the poster's own vote.  Note that Base Plans within the post may be immediately referenced in that user's vote.
 
 Vote lines may have markup applied to them, such as bold, italics, underlines, colors, or URL links, and that markup will be preserved in the final vote.
+
+**Special Note**
+
+Posting vote tally results in a post will cause the program to ignore everything in that post, whether votes or base plans.  You can get around that, however, by placing the vote tally results in a [quote] block, as the [quote] block will be ignored before it tries to look for the vote tally marker (a line starting with #####).
