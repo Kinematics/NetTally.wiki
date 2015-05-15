@@ -23,6 +23,7 @@ The program code is written so as to isolate the core functionality into a DLL s
 
 
 ####Program Usage
-
+For information on using the program, and what all the options do, go to the page on [[Program Usage]]
 
 ####Rules for creating votes
+Check the page on [[Writing Votes]] for rules on valid vote construction in user posts.
