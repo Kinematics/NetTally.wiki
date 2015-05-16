@@ -69,4 +69,4 @@ Vote lines may have markup applied to them, such as bold, italics, underlines, c
 
 **Special Note**
 
-Posting vote tally results in a post will cause the program to ignore everything in that post, whether votes or base plans.  You can get around that, however, by placing the vote tally results in a [quote] block, as the [quote] block will be ignored before it tries to look for the vote tally marker (a line starting with #####).
+Posting vote tally results in a post will cause the program to ignore everything in that post, whether votes or base plans.  You can get around that, however, by placing the vote tally results in a `[quote]` block, as the [quote] block will be ignored before it tries to look for the vote tally marker (a line starting with #####).
