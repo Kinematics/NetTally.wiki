@@ -32,3 +32,6 @@ For information on using the program, and what all the options do, go to the pag
 
 ####Rules for creating votes
 Check the page on [[Writing Votes]] for rules on valid vote construction in user posts.
+
+####Release Notes
+Check the [[Release Notes]] for information on what has changed.
