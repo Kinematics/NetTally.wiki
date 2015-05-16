@@ -52,7 +52,7 @@ Examples:
 
 Note that those votes have to actually exist and been tallied in order for the substitution to occur.
 
-A Base Plan is a portion of a post's vote that starts with `[x] Base Plan X`, where `X` is the name of the plan that can be used via vote referencing.  The Base Plan is comprised of all of the nested vote lines directly beneath it.
+A Base Plan is a portion of a post's vote that starts with `[x] Base Plan Y`, where `Y` is the name of the plan that can be used via vote referencing.  The Base Plan is comprised of all of the nested vote lines directly beneath it.
 
 Example:
 
