@@ -21,6 +21,10 @@ With the recent porting of the .NET framework to Mac and Linux, it may be possib
 
 The program code is written so as to isolate the core functionality into a DLL separate from the actual UI.  In theory, this could then be used to create a version of the program that would run on Android using the Xamarin framework.  However it's not possible to compile any working program with the free Starter Edition of Xamarin because of the extremely restrictive limitations imposed there (max total program size of 128 KB, when 80 KB is required just for the HTML parsing library).  Anyone with a paid version of Xamarin who wishes to build the UI for a version that will run on Android will likely have the appreciation of many users.
 
+**Code Requirements**
+
+If you wish to edit the code, it's written using C# 6 features, which means it requires use of Visual Studio 2015.  The Community Edition (Release Candidate at this point in time) is available for free from Microsoft.
+
 ####Forums
 The program has primarily been tested on the forums for Sufficient Velocity, Space Battles, and Questionable Questing.  It *should* work on any forum based on the XenForo forum software, as well as any vBulletin v3/4/5 forum.
 
