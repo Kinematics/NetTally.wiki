@@ -1,5 +1,9 @@
 ####Release Notes for NetTally
 
+1.0.9 (May 27, 2015)
+* Add vote merging capabilities.
+* Put custom plans at the top of the voter list, and highlight in bold to distinguish from normal voters.
+
 1.0.8 (5/16/2015)
 * Add a link to the Github wiki page.
 * Base Plans are counted as entire blocks when partitioning a vote tally by block.
