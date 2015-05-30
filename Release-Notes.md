@@ -1,5 +1,16 @@
 ####Release Notes for NetTally
 
+1.1.0 (May 30, 2015)
+
+* Add ability to parse votes that mark vote lines with tasks.  Tasks are text in brackets immediately following the initial vote marker.  For example: [x][Major action] Chosen major action
+* Identified tasks will be grouped together in the final vote tally.
+* Base plans may now optionally be followed by a colon for greater clarity.  For example: [x] Base Plan: Trade Plan
+* Fixed issues with when certain buttons could be enabled, primarily for when there are no quests in the dropdown.
+* Added the program's version number to the title of the main window.
+* Added tooltips for all window controls.
+* Disabled controls when validation errors are present.
+
+
 1.0.9 (May 27, 2015)
 * Add vote merging capabilities.
 * Put custom plans at the top of the voter list, and highlight in bold to distinguish from normal voters.
