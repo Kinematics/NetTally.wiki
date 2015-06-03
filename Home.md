@@ -38,4 +38,4 @@ For information on using the program, and what all the options do, go to the pag
 Check the page on [[Writing Votes]] for rules on valid vote construction in user posts.
 
 ####Release Notes
-Check the [[Release Notes]] for information on what has changed.
+Check the [Releases page](https://github.com/Kinematics/NetTally/releases) for information on what has changed in each version.
