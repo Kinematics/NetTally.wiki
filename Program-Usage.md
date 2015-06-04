@@ -69,7 +69,9 @@ If the vote contained ranked votes (via the `Allow Ranked Votes` option), you ma
 
 Select a vote from the `From` and `To` list boxes.  As long as they are not the same vote, you may then click the arrow button between the two list boxes to merge the voters that voted for the vote on the left side into the vote selected on the right side.  The merged vote will then disappear.
 
-Do this as often as necessary to merge together votes that should be treated as 'the same'.  When you close the Merge Votes window, the main window will update with the revisions.
+For ranked votes, only votes that have both the same rank and the same task are allowed to be merged.
+
+When you close the Merge Votes window, the main window will update with the revisions.
 
 Anything that causes a re-tally, including changing vote partitioning, will erase any choices made in the `Merge Votes` window.  Changing the display mode will not affect the merged votes, however.
 
