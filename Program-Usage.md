@@ -10,7 +10,7 @@ The main drop-down control provides a list of forum threads that you can tally. 
 
 Hitting the `F2` key, or the `Edit Name` button will allow you to edit the displayed name for the specific quest thread.  The displayed name can be whatever you want, though duplicate entries can cause problems.
 
-Hitting `F2` or the (now renamed) `Edit URL` button will change the edit box to one that allows you to edit the URL of the thread directly, if needed.
+Hitting `F2` again, or the (now renamed) `Edit URL` button, will change the edit box to one that allows you to edit the URL of the thread directly, if needed, such as if the automatic cleanup didn't work quite right.
 
 And finally, hitting `F2`, `Enter`, or the (now renamed again) `Finish Edit` button will end the edit process.
 
@@ -24,7 +24,7 @@ The first box is the starting post number, and must be at least 1.
 
 The second box is the ending post number.  If the ending post number is 0, the tally will continue to the end of the thread.
 
-In addition, there's a checkbox for `Try Last Threadmark`.  XenForo forums have a feature known as a threadmark that can be used to mark specific posts in a thread, as designated by the thread author.  Generally there are the 'update' posts, and any votes to be tallied will necessarily occur after that point by other users.
+In addition, there's a checkbox for `Try Last Threadmark`.  XenForo forums have a feature known as Threadmarks that can be used to mark specific posts in a thread, as designated by the thread author.  Generally these are the 'update' posts, and any votes to be tallied will necessarily occur after that point by other users.
 
 If the `Try Last Threadmark` checkbox is checked, NetTally will try to find the last threadmark of the thread that does not start with the word "omake", and use that as the starting point for conducting the tally, running from there to the end of the thread.
 
@@ -47,9 +47,43 @@ The above would be considered a single vote block.
 
 In addition, all Base Plans are always considered a single vote block, regardless of their construction.
 
+The `Allow Ranked Votes` checkbox flags whether you want to allow the program to tally vote lines that are marked using a number, in addition to one of one of the normally allowed values (`xX+✓✔`).
+
+    [1] Top choice
+    [2] Second choice
+
+If so, any ranked votes will be processed in an 'instant runoff election' (using Coombs' method) in order to generate a winning entry and the top two runners-up (if any).  See the [[Writing Votes]] section for restrictions on vote formatting.
 
 
-If you check the `Use Spoiler for Voters` checkbox, the tally output will place the list of all voters in a `[spoiler]` block, so that when posted on a forum the name list is not directly visible.  This is useful if the list of voters is relatively long, or if you want people to focus on the votes first, rather than the voters (since they'll have to manually open the spoiler to see who the voters are).
+####Customizing output
+
+**Merge Votes**
+
+Click the `Merge Votes...` button to open the Merge Votes window once you have run a tally.
+
+The window provides two sets of lists. Each of the top list boxes is a list of the currently tallied votes, and the list boxes below them provide the list of voters for the vote that is currently selected in list box above it.
+
+The voter list boxes are purely informative, and are solely there as an aid for choosing votes.
+
+If the vote contained ranked votes (via the `Allow Ranked Votes` option), you may switch between ranked votes and normal votes, since they are recorded and treated separately.
+
+Select a vote from the `From` and `To` list boxes.  As long as they are not the same vote, you may then click the arrow button between the two list boxes to merge the voters that voted for the vote on the left side into the vote selected on the right side.  The merged vote will then disappear.
+
+Do this as often as necessary to merge together votes that should be treated as 'the same'.  When you close the Merge Votes window, the main window will update with the revisions.
+
+Anything that causes a re-tally, including changing vote partitioning, will erase any choices made in the `Merge Votes` window.  Changing the display mode will not affect the merged votes, however.
+
+**Display Mode**
+
+Below the Merge Votes button is a combo box for selecting a Display Mode.
+
+A Display Mode provides a set of rules for formatting the final displayed output.  At present, there are four display modes:
+
+* `Normal`: The basic, original output format without modifications.
+* `Spoiler Voters`: This adds a `[spoiler]` block around the voters listed in each section.  This is useful if the list of voters is relatively long, or if you want people to focus on the votes first, rather than the voters (since they'll have to manually open the spoiler to see who the voters are).
+* `Spoiler All`: In addition to using spoilers around voters, this also adds a `[spoiler]` block around the entire tally.
+* `Compact`: This condenses the voting results down to one-line entries, with the voters listed after the vote line in a comma-delimited list.  The number of votes for each proposal is placed in the bracket block at the start of each line.
+
 
 ####Running a tally
 
@@ -62,21 +96,6 @@ If, for some reason, you need to ensure that fresh copies of all pages were down
 The `Cancel` button can be used to stop a tally mid-run.
 
 The `Copy to Clipboard` button copies the contents of the tally results text box to the clipboard, for pasting into other programs, such as making a forum post with the tally summary.
-
-
-####Modifying the tally (Merging votes)
-
-Click the `Merge Votes` button to open the Merge Votes window once you have run a tally.
-
-The window provides two sets of lists. Each of the top list boxes is a list of the currently tallied votes, and the list boxes below them provide the list of voters for the vote that is currently selected in the top list box.
-
-The voter list boxes are purely informative, and are solely there as an aid for choosing votes.
-
-Select a vote from the `From` and `To` list boxes.  As long as they are not the same vote, you may then click the arrow button between the two list boxes to merge the voters that voted for the vote on the left side into the vote selected on the right side.  The merged vote will then disappear.
-
-Do this as often as necessary to merge together votes that should be treated as 'the same'.  When you close the Merge Votes window, the main window will update with the revisions.
-
-Rerunning the tally, or changing the partitioning method, will reset any merging that was done, and you will need to redo any merges.  Changing the option of whether to spoiler the list of voters, however, will leave the merged versions of the votes in place.
 
 
 ####Notes on the output
