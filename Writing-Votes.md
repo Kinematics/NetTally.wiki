@@ -97,6 +97,17 @@ In the above, the thread lines of Setup/Transport/Fight are the actual plan, and
 
 Any number of Base Plans may be created within a single post, however only up to the point where a non-Base Plan vote line is encountered (ie: a top-level vote line that does not start with `Base Plan`).  Anything beyond that is considered part of the poster's own vote.  Note that Base Plans within the post may be immediately referenced in that user's vote.
 
+####Ordering
+
+The program reads the post and processes it in a sequential order.  The order of items it looks for in a vote are:
+
+* Base Plans.  Any number of base plans may be included in a post, but they must come before any regular voting.
+* Standard votes.  Standard votes must come after base plans, and before any ranked votes.
+* Ranked votes.  Ranked votes are the last item processed.
+
+Once a standard vote is begun, the program will not accept any more base plans.  Likewise, once ranked votes have begun (assuming the checkbox to allow ranked votes is checked), the program will not accept any more standard votes.
+
+
 **Markup**
 
 Vote lines may have markup applied to them, such as bold, italics, underlines, colors, or URL links, and that markup will be preserved in the final vote.
