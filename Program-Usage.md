@@ -111,3 +111,13 @@ Each vote includes the total number of voters that support it, just before the l
 The list of supporters for each vote starts with the poster who first proposed the plan, but all voters after that are listed in alphabetical order.
 
 The total number of voters for the entire tally is listed at the bottom of the tally output.
+
+####Debug Mode
+
+If a file named "debug.txt" is present in the program directory at the time the program is launched, it will enable a couple debugmode options in the program.
+
+First, it will disable the check for the thread author.  That is, the thread author's votes will be counted along with normal users'.
+
+Second, it will save the 'author' of each vote as "username_postID", rather than just "username".  Because of that, each user's individual votes will always be considered unique, so one user can post multiple times, and the program will count each of those votes separately.  This can be useful for testing.
+
+Note that because of the change in the author field, reference votes referring to another username will fail.
