@@ -107,7 +107,7 @@ The `Copy to Clipboard` button copies the contents of the tally results text box
 
 ####Notes on the output
 
-The tally output includes a line in invisible text that starts with `#####`, and includes the program name and version number.  The `#####` indicates that this is a tally post, and the program will skip the post entirely if it's encountered while running the tally.
+The tally output includes a line in invisible text that starts with `#####`, and includes the program name and version number.  The `#####` indicates that this is a tally post, and the program will skip the post entirely if it's encountered while running the tally.  It's the same indicator used and recognized by other tally programs.
 
 If for some reason you need to include the tally in a post that also includes actual votes or base plans, place the tally inside of a `[quote]` block, as quotes are skipped when processing each post.
 
