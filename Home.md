@@ -25,7 +25,7 @@ The program code is written so as to isolate the core functionality into a DLL s
 
 **Code Requirements**
 
-If you wish to edit the code, it's written using C# 6 features, which means it requires use of Visual Studio 2015.  The Community Edition (Release Candidate at this point in time) is available for free from Microsoft.
+If you wish to edit the code, it's written using C# 6 features, which means it requires use of Visual Studio 2015.  The Community Edition is available for free from Microsoft.
 
 ####Forums
 The program has primarily been tested on the forums for Sufficient Velocity, Space Battles, and Questionable Questing.  It *should* work on any forum based on the XenForo forum software, as well as any vBulletin v3/4/5 forum.
