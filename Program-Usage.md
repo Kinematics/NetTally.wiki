@@ -81,7 +81,7 @@ See the page on [[Managing Votes]] for details on the use of the `Manage Votes` 
 
 **Display Mode**
 
-Below the Merge Votes button is a combo box for selecting a Display Mode.
+Below the `Manage Votes` button is a combo box for selecting a Display Mode.
 
 A Display Mode provides a set of rules for formatting the final displayed output.  At present, there are five display modes:
 
