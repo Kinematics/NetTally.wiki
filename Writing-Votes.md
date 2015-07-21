@@ -18,7 +18,7 @@ Valid bracketed characters for ranked votes as:
 
 **Prefix**
 
-A hyphen `-` may be used before the brackets to indent a vote line, indicating that that line is a sub-element of the line above it (also called nesting).  This can be used for organizational purposes, and it also has an effect of partitioning a vote by block.
+A hyphen `-` may be used before the brackets to indent a vote line, indicating that that line is a sub-element of the line above it (also called nesting).  This can be used for organizational purposes, and it also affects how votes are partitioned.
 
 Any number of hyphen indents may be used, in any order.  For example:
 
@@ -67,18 +67,42 @@ Will create this vote:
 
 In addition, a quote within the post will be ignored, even if it contains otherwise valid vote lines.  The tally program will include vote lines from within spoiler blocks, however.
 
-Also, if a vote line has been struck through (~~like this~~), then it will be skipped.
+Also, any text that has been struck through (~~like this~~) will be skipped.
 
 **Reference Votes**
 
-Reference votes are vote lines that refer to votes made prior in the thread (within the range of the tally's search).  They are made by voting for the name of the vote (with an optional prefix of the word 'plan'), where the name is either the vote author (if it's a normal vote), or the name of a plan, if it's a Base Plan vote.
+Reference votes are vote lines that refer to votes or plans that other people have made, referring to them by name (either user name or plan name, respectively). When encountered, the entirety of the original referenced vote will be substituted for the reference line.
 
-When encountered, the entirety of the original referenced vote will be substituted for the reference line.  Because of this, even if the referenced vote is later changed (eg: the user who posted the initial vote posts a different vote later in the thread), the referenced lines remains intact in the vote that used them.  However if the voter whose vote was referenced deletes or strikes out their vote, the reference will fail.
-
-Examples:
+Assuming that there is a user named Kinematics, this vote:
 
     [x] Kinematics
-    [x] Plan Invade
+
+will refer to the vote that Kinematics made.  Another way of referring to that user's vote is:
+
+    [x] Plan Kinematics
+
+Note that these two formats behave differently.
+
+The first version is considered a 'floating' or 'tracking' vote.  The user who voted for Kinematics will use the last vote that Kinematics entered, regardless of where that vote is in the selected post range.  While Kinematics must have submitted a vote prior to this vote, he is also free to change his mind and post new votes, and this particular reference vote will always use the latest version of any votes thus created.
+
+The second version is considered a 'pinned' vote.  That reference is bound to the specific instance of Kinematics' vote that existed at the time this vote was posted.  If Kinematics creates a new vote later on, this one will still refer to the original.
+
+Essentially, the first one votes for the person, and stays with whatever that person proposes.  The second version votes for the plan, and only ever refers to that specific plan.
+
+If voting for a base plan, it works the same way, except that all references to it are effectively always pinned votes, because no new version of the base plan can be created in a later post.  Only the original ever exists.
+
+Because of that, it also means that another person voting for
+
+    [X] Base plan Plantations
+
+after an original version of that base plan was already created, will simply be treated as voting for the base plan that already exists.
+
+Multiple references can be made within the same vote.  For example:
+
+    [x] Kinematics
+    [x] Plan Plantations
+
+will incorporate both Kinematics' vote, and the indicated base plan.
 
 Note that those votes have to actually exist and been tallied in order for the substitution to occur.
 
@@ -93,9 +117,17 @@ Example:
     -[x] Transport
     -[x] Fight
 
-In the above, the thread lines of Setup/Transport/Fight are the actual plan, and will be used in any later votes that have a line of `[x] Plan Invade` or `[x] Invade`.  The substituted version will be promoted one nesting level, so in the above case, all lines are considered top-level `[x]` rather than `-[x]`.
+In the above, the indented lines of Setup/Transport/Fight are the actual plan, and will be used in any later votes that have a line of `[x] Plan Invade` or `[x] Invade`.  The substituted version will be promoted one nesting level, so in the above case, all lines are considered top-level `[x]` rather than `-[x]`.  It will effectively look like:
+
+    [x] Setup
+    [x] Transport
+    [x] Fight
 
 Any number of Base Plans may be created within a single post, however only up to the point where a non-Base Plan vote line is encountered (ie: a top-level vote line that does not start with `Base Plan`).  Anything beyond that is considered part of the poster's own vote.  Note that Base Plans within the post may be immediately referenced in that user's vote.
+
+**Note:** A base plan is **not** automatically voted for by the user that proposes it.  The user must themselves actually vote for the base plan if they want to support it.  This is because the base plan will still exist even if the user that proposed the plan changes their vote at a later time.
+
+There is no limit to the number of base plans proposed within a post, nor any requirement that the person proposing it must support it.
 
 ####Ordering
 
