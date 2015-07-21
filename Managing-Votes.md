@@ -34,3 +34,13 @@ This is primarily for managing partitioned votes, where the support on the lefth
 
 If you select the same vote on both the left and righthand column, you may delete that vote from the tally entirely.  This can be used to clean up joke votes, or votes for things that don't belong in the current tally (such as a spurious vote that ended up within the selected post range).
 
+
+###Tasks
+
+Any selected vote may also have its `task` modified — either adding a new task, deleting a task, or changing it to something else.
+
+This allows you to specify the task each vote should be grouped with, without needing the users to add such details in their own votes.
+
+Right-clicking on a vote in one of the two vote lists will bring up a context menu.  You can define a new task (which will bring up an input box for you to write in), clear the task of the currently selected vote, or select an existing, known task to be applied to the currently selected vote.
+
+Tasks will need to be re-applied if you change the partitioning mode of the tally, or re-run the tally.
