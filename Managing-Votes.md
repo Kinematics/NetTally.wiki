@@ -6,15 +6,13 @@ Click the `Manage Votes...` button in the main window to open the Manage Votes w
 
 The window provides two sets of lists. Each of the top list boxes is a list of the currently tallied votes, and the list boxes below them provide the list of voters for the vote that is currently selected in list box above it.
 
-When you close the Merge Votes window, the main window will update with any revisions.
-
-Anything that causes a re-tally, including changing vote partitioning, will erase any choices made in the `Merge Votes` window.  However changing the display mode will _not_ affect the merged votes.
-
-**Managing Votes**
-
 Within this window you can perform a number of 'housecleaning' tasks in order to make the final tally output more meaningful or tidy.
 
 If the vote contains ranked votes (via the `Allow Ranked Votes` option), you may switch between ranked votes and normal votes, since they are recorded and treated separately.
+
+When you close the `Manage Votes` window, the main window will update with any revisions.
+
+Anything that causes a re-tally, including changing vote partitioning, will erase any choices made in the `Manage Votes` window.  However changing the display mode will _not_ affect any modifications that you have made.
 
 ####Merging Votes
 
