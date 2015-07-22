@@ -108,7 +108,9 @@ Note that those votes have to actually exist and been tallied in order for the s
 
 **Base Plans**
 
-A Base Plan is a portion of a post's vote that starts with `[x] Base Plan Y`, where `Y` is the name of the plan that can be used via vote referencing.  The Base Plan is comprised of all of the nested vote lines directly beneath it.
+A Base Plan is a portion of a user's post that defines a referenceable vote segment.  Its primary use is to allow different people to all vote for the same common portion of a proposal, but still apply their own specific modifications as part of a final design.
+
+Base plans must be defined before any actual user votes, within a post. A base plan starts with `[x] Base Plan Y`, where `Y` is the name of the plan that can be used via vote referencing.  The Base Plan is comprised of all of the nested vote lines directly beneath it.
 
 Example:
 
@@ -126,6 +128,15 @@ In the above, the indented lines of Setup/Transport/Fight are the actual plan, a
 Any number of Base Plans may be created within a single post, however only up to the point where a non-Base Plan vote line is encountered (ie: a top-level vote line that does not start with `Base Plan`).  Anything beyond that is considered part of the poster's own vote.  Note that Base Plans within the post may be immediately referenced in that user's vote.
 
 **Note:** A base plan is **not** automatically voted for by the user that proposes it.  The user must themselves actually vote for the base plan if they want to support it.  This is because the base plan will still exist even if the user that proposed the plan changes their vote at a later time.
+
+Thus, proposing a base plan and using it within the same vote might look like:
+
+    [x] Base Plan Invade
+    -[x] Setup
+    -[x] Transport
+    -[x] Fight
+
+    [x] Invade
 
 There is no limit to the number of base plans proposed within a post, nor any requirement that the person proposing it must support it.
 
