@@ -88,8 +88,8 @@ A Display Mode provides a set of rules for formatting the final displayed output
 * `Normal`: The basic, original output format without modifications.
 * `Spoiler Voters`: This adds a `[spoiler]` block around the voters listed in each section.  This is useful if the list of voters is relatively long, or if you want people to focus on the votes first, rather than the voters (since they'll have to manually open the spoiler to see who the voters are).
 * `Spoiler All`: In addition to using spoilers around voters, this also adds a `[spoiler]` block around the entire tally.
-* `Compact`: This condenses the voting results down to one-line entries, with the voters listed after the vote line in a comma-delimited list.  The number of votes for each proposal is placed in the bracket block at the start of each line.
-* `Streamlined`: This condenses the voting results in the same manner as the `Compact` mode, but doesn't include any voter listing.
+* `Compact`: This condenses the voting results down to one- or two-line entries.  One-line votes are displayed as-is; a two-line vote, where the second line is a sub-vote of the first, will be displayed as-is; anything else will instead be displayed as "Plan X" (where X is the voter or plan name), with a link to the original vote. Voters are listed after the vote line in a comma-delimited list.  The number of votes for each proposal is placed in the bracket block at the start of each line.
+* `Compact, No Voters`: This condenses the voting results in the same manner as the `Compact` mode, but doesn't include any voter listing.
 
 
 ####Running a tally
