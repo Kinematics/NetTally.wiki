@@ -13,7 +13,7 @@ Valid bracketed characters for standard votes are:
 * The plus symbol (+)
 * A checkmark (✓ or ✔)
 
-Valid bracketed characters for ranked votes as:
+Valid bracketed characters for ranked votes are:
 * Any single digit (1-9), excluding '0'
 
 **Prefix**
@@ -45,6 +45,23 @@ A task may be added to any line, however only the first line of a partitioned co
 In the above example, if the vote was not partitioned, the task would be `Name`.  If the vote was partitioned by block, you'd have `Name` and `Race` as the identified tasks, since the `Element` line would be part of the `Race` block.  If the vote was partitioned by line, all three tasks would be used for grouping.
 
 Note that ranked votes are always partitioned by line, and that base plans are considered one entire block if the vote is partitioned by block, regardless of any other indented elements.
+
+**Ranked Votes**
+
+Ranked votes allow you to set a preference order for individual vote options.  These will be run through an Instant Runoff calculation using Coomb's method in order to determine the overall winning vote.
+
+    [1] Sword
+    [2] Spear
+
+The above vote would indicate that your first preference for a weapon is a sword, but that if the sword option is eliminated, your second choice is the spear.
+
+You may vote for multiple different rankings within the same post if you identify them by task.  For example, if you want to do rankings for both the character's weapon and their background at the same time, you might have:
+
+    [1][Weapon] Sword
+    [2][Weapon] Spear
+
+    [1][Background] Squire
+    [2][Background] Noble
 
 
 ####Constructions
