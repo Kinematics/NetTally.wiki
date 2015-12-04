@@ -34,10 +34,10 @@ A cookie needs to be added for any forum that needs a login in order to read the
 
 
 ####Program Usage
-For information on using the program, and what all the options do, go to the page on [[Program Usage]]
+For information on using the program, and what all the options do, go to the page on [[Program Usage|1. Program Usage]]
 
 ####Rules for creating votes
-Check the page on [[Writing Votes]] for rules on valid vote construction in user posts.
+Check the page on [[Writing Votes|2. Writing Votes]] for rules on valid vote construction in user posts.
 
 ####Release Notes
 Check the [Releases page](https://github.com/Kinematics/NetTally/releases) for information on what has changed in each version.
