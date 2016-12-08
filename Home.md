@@ -19,18 +19,18 @@ Experimental versions may be made available on [Google Drive](https://drive.goog
 
 It will not run on Windows XP, as XP can only run .NET 4.0, and is no longer being updated or supported.
 
-With the recent porting of the .NET framework to Mac and Linux, it may be possible to compile the program on each of those platforms. I have not done so personally, however, so I can't comment on how feasible the implementation is.
+With the release of .NET Core, .NET Standard APIs, and the expansion of the Xamarin framework, work is slowly ongoing to try to make versions that will work on Mac, Linux, Android, and iOS.  However, since I don't have any of those systems myself, there's no timeline on when it might actually happen.
 
-The program code is written so as to isolate the core functionality into a DLL separate from the actual UI.  In theory, this could then be used to create a version of the program that would run on Android using the Xamarin framework.  However it's not possible to compile any working program with the free Starter Edition of Xamarin because of the extremely restrictive limitations imposed there (max total program size of 128 KB, when 80 KB is required just for the HTML parsing library).  Anyone with a paid version of Xamarin who wishes to build the UI for a version that will run on Android will likely have the appreciation of many users.
+Others are free to try their own hand at it, if they wish.
 
 **Code Requirements**
 
 If you wish to edit the code, it's written using C# 6 features, which means it requires use of Visual Studio 2015.  The Community Edition is available for free from Microsoft.
 
 ####Forums
-The program has primarily been tested on the forums for Sufficient Velocity, Space Battles, and Questionable Questing.  It *should* work on any forum based on the XenForo forum software, as well as any vBulletin v3/4/5 forum.
+The program has primarily been tested on the forums for Sufficient Velocity, Space Battles, and Questionable Questing.  It *should* work on any forum based on the XenForo forum software, as well as any vBulletin v3/4/5 forum.  Attempts to get it working on other forums have been hindered by limitations in the forum software that make it difficult or impossible to track threads.
 
-A cookie needs to be added for any forum that needs a login in order to read the forum threads.  This has only been done for the Questionable Questing forum at this time, but creating a build for any other such forum is pretty trivial; just edit the ForumCookies.cs file.
+A cookie needs to be added for any forum that needs a login in order to read the forum threads.  This has only been done for the Questionable Questing forum at this time (using a universal cookie created specifically to support NetTally), but creating a build for any other such forum is pretty trivial.
 
 
 ####Program Usage
@@ -38,6 +38,9 @@ For information on using the program, and what all the options do, go to the pag
 
 ####Rules for creating votes
 Check the page on [[Writing Votes|2. Writing Votes]] for rules on valid vote construction in user posts.
+
+####Instructions for managing votes
+Check the page on [[Managing Votes|3. Managing Votes]] for instructions on how to manage votes (eg: merging or deleting, or assigning or changing tasks).
 
 ####Release Notes
 Check the [Releases page](https://github.com/Kinematics/NetTally/releases) for information on what has changed in each version.
