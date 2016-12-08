@@ -38,7 +38,7 @@ Options here include:
 
 * Borda count - The lowest ranking gets 1 point, and each higher ranking gets 1 more point than that.  A list of 5 items would get 5 points for #1, 4 points for #2, and so on.
 * Borda fractional count.  The highest ranking gets 1 point, and each lower ranking gets 1/N points.  So rank 2 gets 1/2 a point, rank 3 gets 1/3 a point, and so on.
-* Wilson score - This is a probabilistic score that uses the lower bound of the margin of error for the combined value of all votes.  It correctly handles vote options where not every voter ranked every item.
+* Wilson score - This is a Bayesian probabilistic score that uses the lower bound of the margin of error for the combined value of all votes (each rank being given a strict linear value).  It correctly handles vote options where not every voter ranked every item.
 
 The Wilson scoring method is used in all places where a scoring method is needed in NetTally.
 
