@@ -46,13 +46,13 @@ The Wilson scoring method is used in all places where a scoring method is needed
 
 Ordered systems are based on the work of Marquis de Condorcet in the 18th century (a contemporary of Borda).  Condorcet winners are those options that would beat every other option in a pairwise contest.
 
-There are a number of algorithms that are used to determine the Condorcet winner of a vote.  The one that is provided in NetTally is the Schulze algorithm.
+There are a number of algorithms that can be used to determine the Condorcet winner of a vote.  The one that is provided in NetTally is the Schulze algorithm.
 
 ###Preferred
 
 This category includes Instant Runoff Voting (IRV) systems.  Non-preferred options are eliminated, until a majority preferred option is revealed.
 
-There are several variants on IRV, including Coombs method, the Baldwin method, and Ranked Instant Runoff.
+There are several variants on IRV, including Coombs method, the Baldwin method, and Ranked Instant Runoff.  The Coombs method was used in earlier versions of NetTally, but has been refined to use the Baldwin method, with support from Wilson scoring.
 
 
 ##Issues
