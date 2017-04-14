@@ -52,7 +52,7 @@ There are a number of algorithms that can be used to determine the Condorcet win
 
 This category includes Instant Runoff Voting (IRV) systems.  Non-preferred options are eliminated, until a majority preferred option is revealed.
 
-There are several variants on IRV, including Coombs method, the Baldwin method, and Ranked Instant Runoff.  The Coombs method was used in earlier versions of NetTally, but has been refined to use the Baldwin method, with support from Wilson scoring.
+There are several variants on IRV, including Coombs method, the Baldwin method, and Rated Instant Runoff.  The Coombs method was used in earlier versions of NetTally, but has been refined to use the Baldwin method, with support from Wilson scoring.
 
 
 ## Issues
@@ -65,7 +65,7 @@ I may provide more details on this at a later time.
 
 ## Algorithm
 
-The final algorithm selected as the default for NetTally is the Ranked Instant Runoff (RIR) system.
+The final algorithm selected as the default for NetTally is the Rated Instant Runoff (RIR) system.
 
 The RIR system first scores all voting options using the Wilson algorithm.  The top two scores are then taken and put in a runoff (a simplified Condorcet test) to check for strict overall preference between the two.  If the runoff is a tie, then the option with the higher score is the winner.
 
