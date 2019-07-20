@@ -7,17 +7,19 @@ NetTally is a program designed to count votes on discussion forums, typically fo
 
 Before running the program, you'll want to be sure you meet the program requirements.
 
-NetTally requires .NET 4.6. This is available on any version of Windows of Vista or higher.
+NetTally version 2 requires .NET Framework 4.7.2.  This works on Windows 7 or later.  This is the current stable long-term build, and will always work on the latest .NET Framework.
 
-Note: Versions up to 1.7.10.1 are usable on .NET 4.5.2.
+NetTally version 3 requires .NET Core 3.  This is currently in preview.
+
+Note: Versions up to 1.7.10.1 are usable on .NET 4.5.2, and versions up to 1.9.10 are usable on .NET 4.6. which should be usable on Windows Vista, if necessary.
 
 There is no installer.  Just unzip the files into their own directory, and run the .exe
 
 The latest version of the program can be downloaded from the [Releases page](https://github.com/Kinematics/NetTally/releases).  The program itself (since version 1.1.1) will notify you if a new version is available, with a link at the bottom of the program window.
 
-Experimental versions may be made available on [Google Drive](https://drive.google.com/folderview?id=0B0A0wGYYRRdaUDhYekJUZGY2dVE&usp=sharing).  In addition, there's a subdirectory within Google Drive folder, called 'NetTally', that contains the unzipped program.  If you link the Google Drive folder to your own (running the desktop version of Google Drive), it should automatically update to the latest version placed there.
+Experimental and preview versions may be made available on [Google Drive](https://drive.google.com/folderview?id=0B0A0wGYYRRdaUDhYekJUZGY2dVE&usp=sharing).
 
-As an alternative, there is a commandline version of the program which can be run on any system that has .NET Core 1.1 installed (including OSX and Linux).
+As an alternative, there is a commandline version of the program which can be run on any system that has .NET Core installed (including OSX and Linux).  The latest version expects .NET Core 2.1.
 
 #### Limitations
 
@@ -25,7 +27,7 @@ It will not run on Windows XP, as XP can only run .NET 4.0, and is no longer bei
 
 #### Code Requirements
 
-If you wish to edit the code, it's written using C#.  The VS2017 branch uses features requiring Visual Studio 2017.  The VS2015 branch has been retired, but may be used with Visual Studio 2015.  The Community Edition is available for free from Microsoft.
+If you wish to edit the code, it's written using C#.  Long-term branches are currently Core2 and Core3.  I use Visual Studio 2019 for development.
 
 ### Forums
 
