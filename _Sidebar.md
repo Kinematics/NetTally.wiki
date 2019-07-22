@@ -7,6 +7,7 @@
     * [[Filters]]
 * [[Writing Votes|2. Writing Votes]]
     * [[Types of Votes]]
+    * [[Proxy Votes]]
     * [[Plans]]
 * [[Managing Votes|3. Managing Votes]]
 * [[Commandline Usage|4. Commandline Usage]]
