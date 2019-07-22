@@ -27,7 +27,7 @@ It will not run on Windows XP, as XP can only run .NET 4.0, and is no longer bei
 
 #### Code Requirements
 
-If you wish to edit the code, it's written using C#.  Long-term branches are currently Core2 and Core3.  I use Visual Studio 2019 for development.
+If you wish to edit the code, please see the wiki page on [[Development]].
 
 ### Forums
 
