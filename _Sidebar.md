@@ -1,7 +1,7 @@
 ### [Home](https://github.com/Kinematics/NetTally/wiki)
 
 * [[Program Usage|1. Program Usage]]
-* [[Program Options|1a. Options]]
+* [[Options]]
     * [[Global Options]]
     * [[Quest Options]]
     * [[Filters]]
