@@ -40,7 +40,7 @@ Syntax: `-s <number>` or `--start <number>`
 
 This defines the first post number that should be tallied within the thread.
 
-See also: [Program usage](https://github.com/Kinematics/NetTally/wiki/1.-Program-Usage#selecting-the-range-of-posts)
+See also: [Selecting the rage of posts](https://github.com/Kinematics/NetTally/wiki/Program-Usage#selecting-the-range-of-posts-to-tally)
 
 ### Ending post
 
@@ -48,7 +48,7 @@ Syntax: `-e <number>` or `--end <number>`
 
 This defines the last post number that should be tallied within the thread.  If it is omitted, or given a value of 0, the tally will run to the end of the thread.
 
-See also: [Program usage](https://github.com/Kinematics/NetTally/wiki/1.-Program-Usage#selecting-the-range-of-posts)
+See also: [Selecting the rage of posts](https://github.com/Kinematics/NetTally/wiki/Program-Usage#selecting-the-range-of-posts-to-tally)
 
 ### Partition Mode
 
@@ -60,7 +60,7 @@ The partition mode values are case-sensitive. (This is a bug in the commandline 
 
 Use this option to set the partition mode for votes in the tally.
 
-See also: [Customizing output](https://github.com/Kinematics/NetTally/wiki/1.-Program-Usage#partitioning-modes)
+See also: [Partitioning Modes](https://github.com/Kinematics/NetTally/wiki/Program-Usage#partitioning-modes)
 
 ### Display Mode
 
@@ -72,7 +72,7 @@ The display mode values are case-sensitive. (This is a bug in the commandline op
 
 Use this option to set the display mode for the tally output.
 
-See also: [Customizing output](https://github.com/Kinematics/NetTally/wiki/1.-Program-Usage#display-modes)
+See also: [Display Modes](https://github.com/Kinematics/NetTally/wiki/Program-Usage#display-modes)
 
 ### Threadmark filters
 
@@ -81,7 +81,7 @@ Valid filters: See the wiki section on [filters](https://github.com/Kinematics/N
 
 Use this to set filters that you want skipped when searching for the last threadmark.
 
-See also: [Quest options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#custom-threadmark-filters)
+See also: [Custom threadmark filters](https://github.com/Kinematics/NetTally/wiki/Quest-Options#custom-threadmark-filters)
 
 ### Username filters
 
@@ -90,7 +90,7 @@ Valid filters: See the wiki section on [filters](https://github.com/Kinematics/N
 
 Use this to define usernames to be filtered out of (or included in) the tally.
 
-See also: [Quest options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#custom-username-filters)
+See also: [Custom username filters](https://github.com/Kinematics/NetTally/wiki/Quest-Options#custom-username-filters)
 
 ### Task filters
 
@@ -99,7 +99,7 @@ Valid filters: See the wiki section on [filters](https://github.com/Kinematics/N
 
 Use this to define specific tasks to be included in the tally.
 
-See also: [Quest options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#custom-task-filters)
+See also: [Custom task filters](https://github.com/Kinematics/NetTally/wiki/Quest-Options#custom-task-filters)
 
 ### Posts per page
 
@@ -109,7 +109,7 @@ Use this to define how many posts are on each page of the thread.
 
 The default value for Sufficient Velocity and SpaceBattles (and other XenForo forums) is 25; for Questionable Questing is 30; and for vBulletin forums is 20.
 
-See also: [Quest options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#posts-per-page)
+See also: [Posts per page](https://github.com/Kinematics/NetTally/wiki/Quest-Options#posts-per-page)
 
 ### Whitespace and punctuation is significant
 
@@ -117,7 +117,7 @@ Syntax: `--whitespace`
 
 Set this to indicate that the option to treat whitespace and punctuation as significant within each vote line should be true.
 
-See also: [Formatting options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#whitespace--punctuation-is-significant)
+See also: [Whitespace/Punctuation is significant](https://github.com/Kinematics/NetTally/wiki/Quest-Options#whitespace--punctuation-is-significant)
 
 ### No plan labels
 
@@ -125,7 +125,7 @@ Syntax: `--noplanlabels`
 
 Set this to indicate that plan labels should not be considered valid for creating plans in the tally.
 
-See also: [Formatting options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#forbid-vote-label-plan-names)
+See also: [Forbid vote plan labels](https://github.com/Kinematics/NetTally/wiki/Quest-Options#forbid-vote-label-plan-names)
 
 ### No user proxy votes
 
@@ -133,7 +133,7 @@ Syntax: `--noproxy`
 
 Set this to indicate that user proxy votes will not be allowed.
 
-See also: [Formatting options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#disable-user-proxy-votes)
+See also: [Disable user proxies](https://github.com/Kinematics/NetTally/wiki/Quest-Options#disable-user-proxy-votes)
 
 ### Pin proxy votes
 
@@ -141,7 +141,7 @@ Syntax: `--pinproxy`
 
 Set this to indicate that all user proxy votes will be considered 'pinned'.
 
-See also: [Formatting options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#force-pinned-proxy-votes)
+See also: [Force pinned user proxies](https://github.com/Kinematics/NetTally/wiki/Quest-Options#force-pinned-proxy-votes)
 
 ### Ignore spoilers
 
@@ -149,7 +149,7 @@ Syntax: `--nospoilers`
 
 Set this to indicate that the tally program should ignore spoilers when constructing votes.
 
-See also: [Formatting options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#ignore-spoilers)
+See also: [Ignore spoilers](https://github.com/Kinematics/NetTally/wiki/Quest-Options#ignore-spoilers)
 
 ### Trim long vote lines
 
@@ -157,7 +157,7 @@ Syntax: `--trim`
 
 Set this to indicate that the program should try to trim long vote lines.
 
-See also: [Formatting options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#trim-extended-vote-descriptions)
+See also: [Trim extended vote descriptions](https://github.com/Kinematics/NetTally/wiki/Quest-Options#trim-extended-vote-descriptions)
 
 ### Disable ranked voting
 
@@ -173,4 +173,4 @@ Syntax: `--debug`
 
 Set this to enable debug mode.
 
-See also: [Misc options](https://github.com/Kinematics/NetTally/wiki/1a.-Options#debug-mode)
+See also: [Debug Mode](https://github.com/Kinematics/NetTally/wiki/Global-Options#debug-mode)
