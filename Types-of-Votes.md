@@ -1,7 +1,6 @@
-## Types of Votes
 From the marker section, you can see that NetTally handles a variety of different voting methods.  Each one serves a different purpose, and you should consider which one works for the type of vote you are holding.
 
-### Standard Votes
+## Standard Votes
 ```
 [X] A standard vote
 ```
@@ -9,7 +8,7 @@ Standard votes are used to simply count up the total number of people supporting
 
 Standard votes are the default used in most cases, as they are the simplest to use and understand.  There are many situations where such a voting method does not adequately capture the desires of the votingbase.
 
-### Ranked Votes
+## Ranked Votes
 ```
 [#1] My first choice
 [#2] My second choice
@@ -27,7 +26,7 @@ Note that ranked votes are evaluated by task, so you can use the same numbers mu
 
 The above would give your first and second choice for each selected task.
 
-### Scored Votes
+## Scored Votes
 Scored voting allows you to specify an evaluation of a vote option independently of other options (compared to ranked voting, which explicitly compares them to other options).  This allows you to decide on a value for an option without having to consider an explicitly better-or-worse preference order.  This also means that you are basically unlimited in the number of options you can rate, since you don't have to give each one a specified ordered number.
 
 Further, it allows you to give a *degree* of preference that ranked voting doesn't allow.  For exmaple:
@@ -41,7 +40,7 @@ Further, it allows you to give a *degree* of preference that ranked voting doesn
 
 Even though the 'ranking' of the options is the same as in the ranked voting example, with scored voting you can show the degree to which you prefer one option vs another.  In this case, the two weapons are almost equal, whereas the background shows a massive preference for one over the other.
 
-### Approval/Disapproval Votes
+## Approval/Disapproval Votes
 The approval vote type is different than the approval voting method that you may see in discussions of different voting methods.  This is more about allowing players to vote *against* an option.  For example:
 
     [+][Weapon] Sword
@@ -52,7 +51,7 @@ The approval vote type is different than the approval voting method that you may
 
 This is showing positive expression towards three of the options, and negative expression towards the last.  In the final output, both the total number of +'s and total number of -'s each vote option got will be displayed, allowing the QM to better evaluate the overall feeling of the voterbase towards an option.
 
-### Sub-votes
+## Sub-votes
 Any vote type you use only applies to the first line of a vote partition.  If there is no partitioning done to the vote, that means it only counts what's on the first line of the vote.  If the tally partitions by block, then each individual block will adopt its own rating.  For example:
 ```
 [90%] Highway patrol
@@ -61,7 +60,7 @@ Any vote type you use only applies to the first line of a vote partition.  If th
 ```
 In this example, if there was no partitioning, the entire vote would get a rating of 90%.  However if the tally was partitioned by block, then the `Then get dinner` line would not get an explicit score value.
 
-### What happens when voting types don't match?
+## What happens when voting types don't match?
 Suppose you have the following set of votes:
 ```
 [90%] Get dinner
