@@ -1,13 +1,9 @@
-# Quest Options
-
 Quest options change program behavior only for the specific quest they are associated with.
-
----
 
 ## Filtering
 Filtering provides ways to control which posts are processed in the process of tallying a vote.  There are several different types of filters you can use, and they are presented on the first tab of the `Quest Options` dialog.
 
-Below, the different types of filters are described.  The specific syntax for entering filters is provided in a section at the bottom of this page.
+Below, the different types of filters are described.  The specific syntax for entering filters is on the [[Filters]] page.
 
 ### Custom Threadmark Filters
 XenForo forums have the option to use threadmarks for bookmarking posts within their threads.  NetTally uses these threadmarks to find the most recent update post, and start tallying after that point, if the option in the main window is checked. However not all threadmarks are actual updates, and these secondary threadmarks can cause the program to find the wrong post to start tallying from.
@@ -17,7 +13,7 @@ By default, the program ignores threadmarks with the word "omake" in the title. 
 If you provide custom threadmark filters, any threadmarks containing the filter words or patterns will be ignored when searching for the most recent threadmark.  That way the program can find the proper starting point in the threadmark list.
 
 ### Custom Task Filters
-Custom task filters may be used to limit what portions of each vote are included in the tally.  For example, partitioning by line and specifying a custom task filter means that [i]only[/i] vote lines that contain that task will be tallied.  That also means that a later vote by that same user, but which does not include the specified task, will be ignored, and not cause the later post to replace the original vote.
+Custom task filters may be used to limit what portions of each vote are included in the tally.  For example, partitioning by line and specifying a custom task filter means that *only* vote lines that contain that task will be tallied.  That also means that a later vote by that same user, but which does not include the specified task, will be ignored, and not cause the later post to replace the original vote.
 
 This can be useful for handling voting for options where the votes themselves can cross multiple 'normal' vote periods.  Thus a user could have any number of normal votes, and only need to include a special [task] vote somewhere in the broader range that's being considered, without worrying about it being lost by any later vote they make.
 
@@ -75,27 +71,27 @@ Both of them will be treated as a reference to the plan in question.  Sometimes 
 If you enable this option, then the second form of referring to a plan to vote for will be forbidden, and it will be treated as just a normal vote lines.
 
 ### Forbid Vote Label Plan Names
-One of the methods of defining [plans](https://github.com/Kinematics/NetTally/wiki/2.-Writing-Votes#plans) is to label the very first line of the vote with a plan name.  For example:
+One of the methods of defining [plans](https://github.com/Kinematics/NetTally/wiki/Plans) is to label the very first line of the vote with a plan name.  For example:
 
 ```
 [x] Plan squee
 [x] Squeeeee
 ```
 
-This form of naming plans can occasionally cause problems, because there's no explicit content for the plan (additional lines [indented](https://github.com/Kinematics/NetTally/wiki/2.-Writing-Votes#prefix) underneath the main plan naming line)
+This form of naming plans can occasionally cause problems, because there's no explicit content for the plan (additional lines [indented](https://github.com/Kinematics/NetTally/wiki/Writing-Votes#prefix-optional) underneath the main plan naming line)
 
 Turning this option on will mean that such plans will not be created, and the label line will be treated as just another line in the vote.
 
 ### Disable User Proxy Votes
 
-[Proxy votes](https://github.com/Kinematics/NetTally/wiki/2.-Writing-Votes#proxy-votes) allow a voter to reference another user by name, and import that user's vote into their own.  Essentially, they vote for whatever the other user voted for.
+[[Proxy votes]] allow a voter to reference another user by name, and import that user's vote into their own.  Essentially, they vote for whatever the other user voted for.
 
 In some cases this can cause problems, most notably when there's another user who is voting whose name matches one of the things being voted for.  For example, `[x] Valor`, when there's another user in the thread named 'Valor'.
 
-Disabling user proxy votes means that anyone who voted `[x] Valor` does not have Valor's vote imported into their own.  However it also means that all the *other* proxy votes in the thread are not imported, either.  Manual merges will be necessary in the [[Manage Votes|3.-Managing-Votes]] window to clean things up.
+Disabling user proxy votes means that anyone who voted `[x] Valor` does not have Valor's vote imported into their own.  However it also means that all the *other* proxy votes in the thread are not imported, either.  Manual merges will be necessary in the [[Manage Votes]] window to clean things up.
 
 ### Force Pinned Proxy Votes
-[Proxy votes](https://github.com/Kinematics/NetTally/wiki/2.-Writing-Votes#proxy-votes) by default refer to the most current version of the referred-to user proxy (plan proxies only ever have one version, so this doesn't apply to them).  This allows voters to vote for another user, and if that user later changes their vote, the proxy vote will still refer to the latest version.
+[[Proxy votes]] by default refer to the most current version of the referred-to user proxy (plan proxies only ever have one version, so this doesn't apply to them).  This allows voters to vote for another user, and if that user later changes their vote, the proxy vote will still refer to the latest version.
 
 Setting this option disables that process, and makes it so that proxy vote can only ever refer to the most recent vote made by the proxy at the time of the voter's post.
 
@@ -112,7 +108,7 @@ For example, imagine a series of posts:
 
 Under normal circumstances, User 2 will be voting for `Idea 2`, since that's the last version of User 1's vote that was tallied.  However with this option set, User 2 will be voting for `Idea 1`.
 
-This is effectively making all proxy votes into [pinned proxies](https://github.com/Kinematics/NetTally/wiki/2.-Writing-Votes#pinned-proxies).
+This is effectively making all proxy votes into [pinned proxies](https://github.com/Kinematics/NetTally/wiki/Proxy-Votes#pinned-proxies).
 
 
 ### Ignore Spoilers
