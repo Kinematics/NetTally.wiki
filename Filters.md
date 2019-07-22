@@ -1,4 +1,3 @@
-# Filters
 Filters are handled in one of two ways: Simple, and Regex.  The following sections explain how to enter filters of each type.
 
 ## Simple Filters
@@ -17,7 +16,7 @@ Regexes can be anything that the .NET regex engine can understand.  They are alw
 
 ---
 
-### Inverted Filters
+### Negating (or Inverting) Filters
 For each type of filter, there may be cases where you want to 'invert' it.  For example, rather than ignore all posts by `TheBleachDoctor, AnonymousRabbit, Higure`, it may be that those are the *only* votes that you want to include.
 
 You can invert the meaning of any filter by putting a `!` at the start of the filter line.  This works for both simple and regex filters.  For example:
