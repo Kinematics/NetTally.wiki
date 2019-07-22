@@ -25,10 +25,6 @@ As an alternative, there is a commandline version of the program which can be ru
 
 It will not run on Windows XP, as XP can only run .NET 4.0, and is no longer being updated or supported.
 
-#### Code Requirements
-
-If you wish to edit the code, please see the wiki page on [[Development]].
-
 ### Forums
 
 The program has primarily been tested on the forums for Sufficient Velocity, Space Battles, and Questionable Questing.  It *should* work on any forum based on the XenForo forum software, as well as any vBulletin v3/4/5 forum.  Attempts to get it working on other forums have been hindered by limitations in the forum software that make it difficult or impossible to track threads.
@@ -37,15 +33,18 @@ A cookie needs to be added for any forum that needs a login in order to read the
 
 
 ### Program Usage
-For information on using the program, and what all the options do, go to the page on [[Program Usage|1. Program Usage]].
+For information on using the program, and what all the options do, go to the page on [[Program Usage]], and also check out the [[Options]] pages.
 
-For usage of the commandline version of the program, check the wiki page on [[Commandline Usage|4. Commandline Usage]].
+For usage of the commandline version of the program, check the wiki page on [[Commandline Usage]].
 
-### Rules for creating votes
-Check the page on [[Writing Votes|2. Writing Votes]] for rules on valid vote construction in user posts.
+Check the pages on [[Writing Votes]] for rules on valid vote construction in user posts.
 
-### Instructions for managing votes
-Check the page on [[Managing Votes|3. Managing Votes]] for instructions on how to manage votes (eg: merging or deleting, or assigning or changing tasks).
+Check the page on [[Managing Votes]] for instructions on how to manage votes (eg: merging or deleting, or assigning or changing tasks).
+
+#### Coding Requirements
+
+If you wish to edit the code, please see the wiki page on [[Development]].
 
 ### Release Notes
 Check the [Releases page](https://github.com/Kinematics/NetTally/releases) for information on what has changed in each version.
+
