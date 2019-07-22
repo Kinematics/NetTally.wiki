@@ -11,5 +11,5 @@
     * [[Plans]]
 * [[Managing Votes]]
 * [[Commandline Usage]]
-* Technical Details
+* Technical Information
     * [[Ranked Voting]]
