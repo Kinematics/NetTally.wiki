@@ -33,7 +33,7 @@ If you select the same vote on both the left and righthand column, you may delet
 
 ## Tasks
 
-Any selected vote may also have its [task](https://github.com/Kinematics/NetTally/wiki/2.-Writing-Votes#task) modified — either adding a new task, deleting a task, or changing it to something else.
+Any selected vote may also have its [task](https://github.com/Kinematics/NetTally/wiki/Writing-Votes#task-optional) modified — either adding a new task, deleting a task, or changing it to something else.
 
 This allows you to specify the task each vote should be grouped with, without needing the users to add such details in their own votes.
 
