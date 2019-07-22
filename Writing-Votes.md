@@ -1,5 +1,3 @@
-# Writing Votes
-
 These are the rules that define what are considered valid votes for the program to tally.
 
 ## Syntax
@@ -83,33 +81,21 @@ Will create this vote:
 
 Any quote within the post will be ignored, even if it contains otherwise valid vote lines.  The tally program *will* include vote lines from within spoiler blocks, unless [that option](https://github.com/Kinematics/NetTally/wiki/1a.-Options#ignore-spoilers) is disabled.
 
-Any text that has been struck through (~~like this~~) will be skipped.  If you strike out an entire vote line:
+### Markup
+Vote lines may have markup applied to them, such as bold, italics, underlines, colors, or URL links, and that markup will be preserved in the final vote, as long as the markup is within the content area of each line.  Markup that is part of the pre-content area (the prefix, marker, or task parts of a vote line), or that spans multiple lines, will be discarded.
 
-~~[x] First vote line~~
+If you strike through the marker of the post (eg: ~~[X]~~ My vote) or the entire line (eg: ~~[X] My vote~~), that line will be ignored by the tally.  However if you only strike through part of the content (eg: [X] Go ~~east~~ west!), the strike-through will be retained.
 
-Then that vote line will be removed from your vote.  However if you strike through only part of the vote line:
+Note that if the strike-through contains a line break, such that it wraps around to a new line, the entire strike-through section, as well as any remaining text on that line, is discarded, because it's likely to corrupt the vote.
 
-[x] First vote ~~line~~
-
-Then only the part that was struck through will be removed, leaving you with a final vote of:
-
-[x] First vote
-
-This is currently a limitation in how vote lines are parsed.
-
-
-
+Note: Prior to version 2.2, all struck-through text was entirely discarded, even text inside the content area.
 
 ## Order of processing
 The program scans all posts for plans before it begins processing actual votes.  This means that someone voting for a plan before the plan is actually defined in-thread (generally because of editing an earlier post) will still have their vote attached to the correct plan.
 
-This applies for base plans, embedded plans, and plan labels.
+This applies for proposed plans, explicit plans, and plan labels.
 
-## Other
-### Markup
-Vote lines may have markup applied to them, such as bold, italics, underlines, colors, or URL links, and that markup will be preserved in the final vote, as long as the markup is within the content area of each line.  Markup that is part of the pre-content area (the prefix, marker, or task parts of a vote line), or that spans multiple lines, will be discarded.
-
-### Special Note
+## Special Note
 Posting vote tally results in a post will cause the program to ignore everything in that post, whether votes or base plans.  You can get around that, however, by placing the vote tally results in a `[quote]` block, as the [quote] block will be ignored before it tries to look for the vote tally marker (a line starting with #####).
 
 Likewise, you can force the tally program to ignore your post by simply adding the ##### marker to the start of any line in the post.
