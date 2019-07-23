@@ -47,7 +47,7 @@ However, sometimes the difference in punctuation matters.  For example, `[x] Smi
 If you need to ensure that such punctuation differences are treated separately, turn on this flag.
 
 ### Case is Significant
-By default, the program ignores the case of the vote text.  `[x] YES` and `[x] yes` are considered the same.  There may be times, however, when you need to be able to distinguish between votes of different casing, for similar reasons to the whitespace and punctuation option, above.
+By default, the program ignores the case of the vote text.  `[x] YES` and `[x] yes` are considered the same.  There may be times, however, when you need to be able to distinguish between votes of different casing, for similar reasons to the whitespace and punctuation option, above.  For example, `[X] TSUNdere` vs `[X] tsunDERE`.
 
 In order to compare vote lines in a case-sensitive manner, enable this option.
 
