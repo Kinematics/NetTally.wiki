@@ -2,7 +2,7 @@ If you wish to get into the code of NetTally yourself, it's written using C#.  T
 
 ### Development branch: dev, Core3
 
-System Requirements:  .NET Core 3 Preview 6+
+System Requirements:  .NET Core 3.1 (LTS)
 
 C# 8.0
 
