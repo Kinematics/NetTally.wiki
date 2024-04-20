@@ -19,8 +19,6 @@ This can be useful for handling voting for options where the votes themselves ca
 
 The default handling of task filters will cause only vote lines that contain the specified task to be included in the vote tally.
 
-Custom task filters are not saved across program runs, as their use tends to be fairly narrowly specialized.
-
 ### Custom Username Filters
 At times it may be useful to include or exclude specific users from the tally.  Perhaps the quest is a closed run, and only certain people should be allowed to vote, or perhaps someone enters a vote that interferes with the rest of the tally, or is revealed to be a sock puppet that you want to ignore.  There may also be times when you want to turn off the filter that prevents any posts by the thread author from being counted.
 
@@ -68,7 +66,7 @@ or
 ```
 Both of them will be treated as a reference to the plan in question.  Sometimes this is not desirable, and you only want people who are specifically voting for the 'plan' to count as doing so.
 
-If you enable this option, then the second form of referring to a plan to vote for will be forbidden, and it will be treated as just a normal vote lines.
+If you enable this option, then the second form of referring to a plan to vote for will be forbidden, and it will be treated as just a normal vote line.
 
 ### Forbid Vote Label Plan Names
 One of the methods of defining [plans](https://github.com/Kinematics/NetTally/wiki/Plans) is to label the very first line of the vote with a plan name.  For example:
