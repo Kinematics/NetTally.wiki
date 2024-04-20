@@ -19,15 +19,21 @@ By default, if a vote has no users voting it, it is not displayed.  This general
 
 Turning this option on will show such votes even though they don't have any real users supporting them.
 
-## Misc
+## Networking
 ### Disable Web Proxy
 There are times when a web proxy can interfere with NetTally's ability to load pages.  This disables the automatic lookup process so that the HTTP client tries to connect directly to the internet.
 
 Enable this if you are having troubles getting the program to connect to a forum host.
 
-### Debug Mode
-Activating debug mode will only last until the next time the program is restarted.  It will always reset to false on startup.
+## Debugging
+### Track Post Authors Uniquely
+Activating this option will only last until the next time the program is restarted.  It will always reset to false on startup.
 
-When active, debug mode will store the author name with the post ID attached to it, for each post.  That is, the author of each post will be considered "username_12345" instead of just "username".  This ensures that the author of every single post is considered unique, even if it's the same author posting multiple times.  It also means that the default filter preventing anything posted by the thread author from being tallied doesn't affect the results.
+When active, the program will store the author name with the post ID attached to it, for each post.  That is, the author of each post will be considered "username_12345" instead of just "username".  This ensures that the author of every single post is considered unique, even if it's the same author posting multiple times.  It also means that the default filter preventing anything posted by the thread author from being tallied doesn't affect the results.
 
 Note that proxy votes will not properly link to an original post if they are written as "username".  They need to use the exact username + post ID to link to a specific other post.
+
+### Debug Mode
+Activating this option will only last until the next time the program is restarted.  It will always reset to false on startup.
+
+When active, this will display additional information for tallies, as well as log additional information to the logging output (such as the log file in `C:\ProgramData\NetTally\Logs`).
