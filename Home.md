@@ -9,17 +9,17 @@ Before running the program, you'll want to be sure you meet the program requirem
 
 NetTally version 2 requires .NET Framework 4.7.2.  This works on Windows 7 or later.  This is the current stable long-term build, and will always work on the latest .NET Framework.
 
-NetTally version 3 requires .NET Core 3.  This is currently in preview.
+NetTally versions 3 & 4 requires .NET Core 3.
+
+NetTally version 5 requires .NET 8. This is the current LTS (long-term support) version of .NET. This is currently in preview. It should work on Linux, and be buildable for Mac OS-X.
 
 Note: Versions up to 1.7.10.1 are usable on .NET 4.5.2, and versions up to 1.9.10 are usable on .NET 4.6. which should be usable on Windows Vista, if necessary.
+
+There is a commandline version of the program which can be run on any system that has .NET Core installed (including OSX and Linux).
 
 There is no installer.  Just unzip the files into their own directory, and run the .exe
 
 The latest version of the program can be downloaded from the [Releases page](https://github.com/Kinematics/NetTally/releases).  The program itself (since version 1.1.1) will notify you if a new version is available, with a link at the bottom of the program window.
-
-Experimental and preview versions may be made available on [Google Drive](https://drive.google.com/folderview?id=0B0A0wGYYRRdaUDhYekJUZGY2dVE&usp=sharing).
-
-As an alternative, there is a commandline version of the program which can be run on any system that has .NET Core installed (including OSX and Linux).  The latest version expects .NET Core 2.1.
 
 #### Limitations
 
