@@ -86,7 +86,7 @@ Turning this option on will mean that such plans will not be created, and the la
 
 In some cases this can cause problems, most notably when there's another user who is voting whose name matches one of the things being voted for.  For example, `[x] Valor`, when there's another user in the thread named 'Valor'.
 
-Disabling user proxy votes means that anyone who voted `[x] Valor` does not have Valor's vote imported into their own.  However it also means that all the *other* proxy votes in the thread are not imported, either.  Manual merges will be necessary in the [[Manage Votes]] window to clean things up.
+Disabling user proxy votes means that anyone who voted `[x] Valor` does not have Valor's vote imported into their own.  However it also means that all the *other* proxy votes in the thread are not imported, either.  Manual merges will be necessary in the [[Managing Votes]] window to clean things up.
 
 ### Force Pinned Proxy Votes
 [[Proxy votes]] by default refer to the most current version of the referred-to user proxy (plan proxies only ever have one version, so this doesn't apply to them).  This allows voters to vote for another user, and if that user later changes their vote, the proxy vote will still refer to the latest version.
